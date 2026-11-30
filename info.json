@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "8e1b884197a74fc36ed494aefc05347639cec586",
+    "author": "Maëlle Salmon <maelle.salmon@yahoo.se>",
+    "time": "2026-11-24T13:42:20Z",
+    "files": 1,
+    "merge": false,
+    "message": "Clarify accounts' shared ownership (#142)\n\n* Clarify accounts' shared ownership\n\nFix #141\n\n* Update admin-setup.Rmd\n\n* Update vignettes/admin-setup.Rmd\n\nCo-authored-by: Mauro Lepore <maurolepore@gmail.com>\n\n---------\n\nCo-authored-by: Mauro Lepore <maurolepore@gmail.com>"
+  },
+  "repo": "https://github.com/ropensci-review-tools/roreviewapi",
+  "pkg": "roreviewapi",
+  "time": "2026-11-30T11:49:57Z"
+}
